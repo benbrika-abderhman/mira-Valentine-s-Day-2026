@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day, Mira 🍓❤️</title>
+    <meta name="description"
+        content="A romantic Valentine's Day love letter website dedicated to the most beautiful girl, Mira.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Welcome Overlay — click to enter & start music -->
+    <div id="welcome-overlay" class="welcome-overlay">
+        <div class="welcome-content">
+            <div class="welcome-hearts">💕</div>
+            <h2 class="welcome-title">🍓 A Special Surprise For You 🍓</h2>
+            <p class="welcome-name handwritten">Mira</p>
+            <button id="enter-btn" class="enter-btn">
+                <span>💝</span> Open My Heart <span>💝</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Floating particles container -->
+    <div id="particles-container"></div>
+
+    <!-- Floating strawberries & hearts -->
+    <div id="floating-elements"></div>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- HERO SECTION -->
+    <!-- ════════════════════════════════════════════ -->
+    <section id="hero" class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="hearts-cluster">
+                <span class="heart h1">❤️</span>
+                <span class="heart h2">💕</span>
+                <span class="heart h3">💗</span>
+                <span class="heart h4">🩷</span>
+                <span class="heart h5">❤️</span>
+            </div>
+            <h1 class="hero-title">I Love You, Mira</h1>
+            <p class="hero-subtitle">Happy Valentine's Day My Love</p>
+            <div class="hero-decorations">
+                <span class="deco strawberry-left">🍓</span>
+                <span class="deco rose-left">🌹</span>
+                <span class="deco ribbon">🎀</span>
+                <span class="deco rose-right">🌹</span>
+                <span class="deco strawberry-right">🍓</span>
+            </div>
+            <a href="#love-message" class="valentine-btn">
+                <span class="btn-heart">💝</span>
+                Read My Love Letter
+                <span class="btn-heart">💝</span>
+            </a>
+        </div>
+        <!-- Teddy bear -->
+        <div class="teddy-container">
+            <div class="teddy-bear">
+                <div class="teddy-emoji">🧸</div>
+                <div class="teddy-heart">❤️</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- LOVE MESSAGE SECTION -->
+    <!-- ════════════════════════════════════════════ -->
+    <section id="love-message" class="section love-message-section">
+        <div class="section-header">
+            <span class="section-icon">💌</span>
+            <h2 class="section-title handwritten">My Love Letter to You</h2>
+            <div class="title-decoration">
+                <span>🍓</span><span class="line"></span><span>❤️</span><span class="line"></span><span>🍓</span>
+            </div>
+        </div>
+        <div class="love-letter-container">
+            <div class="letter-card">
+                <div class="letter-stamp">💋</div>
+                <div class="letter-content">
+                    <p class="letter-greeting handwritten">My Dearest Mira,</p>
+                    <p class="letter-text">
+                        Every moment with you feels like the sweetest strawberry on a warm summer day —
+                        pure, beautiful, and absolutely perfect. You are the reason my heart beats
+                        with joy, and the reason behind every smile on my face.
+                    </p>
+                    <p class="letter-text">
+                        On this Valentine's Day, I want you to know that you are the most precious gift
+                        life has ever given me. Your laughter is my favorite melody, your smile is my
+                        sunshine, and your love is the sweetest thing I've ever known.
+                    </p>
+                    <p class="letter-text">
+                        You make every ordinary day extraordinary. I love you more than words could ever
+                        express, more than all the strawberries in the world, and more with every passing second.
+                    </p>
+                    <p class="letter-signature handwritten">Forever Yours ❤️</p>
+                </div>
+                <div class="letter-seal">
+                    <span>💕</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- PHOTO FRAME SECTION -->
+    <!-- ════════════════════════════════════════════ -->
+    <section id="our-photo" class="section photo-section">
+        <div class="section-header">
+            <span class="section-icon">📸</span>
+            <h2 class="section-title handwritten">Our Special Moment</h2>
+            <div class="title-decoration">
+                <span>🌹</span><span class="line"></span><span>💗</span><span class="line"></span><span>🌹</span>
+            </div>
+        </div>
+        <div class="heart-frame-container">
+            <div class="heart-photo-frame">
+                <svg viewBox="0 0 300 280" class="heart-svg-frame">
+                    <defs>
+                        <clipPath id="heart-clip">
+                            <path
+                                d="M150,260 C150,260 20,180 20,100 C20,50 60,20 100,20 C130,20 150,45 150,45 C150,45 170,20 200,20 C240,20 280,50 280,100 C280,180 150,260 150,260 Z" />
+                        </clipPath>
+                        <filter id="heart-shadow">
+                            <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#e91e6380" />
+                        </filter>
+                    </defs>
+                    <g filter="url(#heart-shadow)">
+                        <path
+                            d="M150,260 C150,260 20,180 20,100 C20,50 60,20 100,20 C130,20 150,45 150,45 C150,45 170,20 200,20 C240,20 280,50 280,100 C280,180 150,260 150,260 Z"
+                            fill="#fff5f5" stroke="#e91e63" stroke-width="3" />
+                    </g>
+                    <text x="150" y="130" text-anchor="middle" fill="#e91e63" font-size="14" font-family="Poppins"
+                        opacity="0.5">Your Photo</text>
+                    <text x="150" y="155" text-anchor="middle" fill="#e91e63" font-size="12" font-family="Poppins"
+                        opacity="0.4">Goes Here</text>
+                    <text x="150" y="100" text-anchor="middle" fill="#e91e63" font-size="32">📷</text>
+                </svg>
+            </div>
+            <p class="photo-caption handwritten">Place our beautiful photo here 💕</p>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- OUR MEMORIES SECTION -->
+    <!-- ════════════════════════════════════════════ -->
+    <section id="memories" class="section memories-section">
+        <div class="section-header">
+            <span class="section-icon">🎞️</span>
+            <h2 class="section-title handwritten">Our Memories Together</h2>
+            <div class="title-decoration">
+                <span>🍓</span><span class="line"></span><span>💕</span><span class="line"></span><span>🍓</span>
+            </div>
+        </div>
+        <div class="memories-gallery">
+            <div class="memory-card" data-aos>
+                <div class="memory-frame">
+                    <div class="memory-placeholder">
+                        <span class="memory-icon">📸</span>
+                        <span class="memory-text">Memory 1</span>
+                    </div>
+                </div>
+                <p class="memory-caption handwritten">Our first date 🌹</p>
+            </div>
+            <div class="memory-card" data-aos>
+                <div class="memory-frame">
+                    <div class="memory-placeholder">
+                        <span class="memory-icon">📸</span>
+                        <span class="memory-text">Memory 2</span>
+                    </div>
+                </div>
+                <p class="memory-caption handwritten">That sunset together 🌅</p>
+            </div>
+            <div class="memory-card" data-aos>
+                <div class="memory-frame">
+                    <div class="memory-placeholder">
+                        <span class="memory-icon">📸</span>
+                        <span class="memory-text">Memory 3</span>
+                    </div>
+                </div>
+                <p class="memory-caption handwritten">Our adventure 🏔️</p>
+            </div>
+            <div class="memory-card" data-aos>
+                <div class="memory-frame">
+                    <div class="memory-placeholder">
+                        <span class="memory-icon">📸</span>
+                        <span class="memory-text">Memory 4</span>
+                    </div>
+                </div>
+                <p class="memory-caption handwritten">Laughing together 😄</p>
+            </div>
+            <div class="memory-card" data-aos>
+                <div class="memory-frame">
+                    <div class="memory-placeholder">
+                        <span class="memory-icon">📸</span>
+                        <span class="memory-text">Memory 5</span>
+                    </div>
+                </div>
+                <p class="memory-caption handwritten">Special celebration 🎉</p>
+            </div>
+            <div class="memory-card" data-aos>
+                <div class="memory-frame">
+                    <div class="memory-placeholder">
+                        <span class="memory-icon">📸</span>
+                        <span class="memory-text">Memory 6</span>
+                    </div>
+                </div>
+                <p class="memory-caption handwritten">Always & forever 💕</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- WHY I LOVE YOU SECTION -->
+    <!-- ════════════════════════════════════════════ -->
+    <section id="why-i-love-you" class="section reasons-section">
+        <div class="section-header">
+            <span class="section-icon">💝</span>
+            <h2 class="section-title handwritten">Why I Love You</h2>
+            <div class="title-decoration">
+                <span>🌹</span><span class="line"></span><span>❤️</span><span class="line"></span><span>🌹</span>
+            </div>
+        </div>
+        <div class="reasons-grid">
+            <div class="reason-card" data-aos>
+                <div class="reason-icon">😊</div>
+                <h3 class="reason-title">Your Beautiful Smile</h3>
+                <p class="reason-text">Your smile lights up my entire world and makes every dark day brighter.</p>
+            </div>
+            <div class="reason-card" data-aos>
+                <div class="reason-icon">💖</div>
+                <h3 class="reason-title">Your Kind Heart</h3>
+                <p class="reason-text">The way you care about everyone around you makes you truly beautiful inside and
+                    out.</p>
+            </div>
+            <div class="reason-card" data-aos>
+                <div class="reason-icon">✨</div>
+                <h3 class="reason-title">Your Magic</h3>
+                <p class="reason-text">You have a magical way of making everything around you feel special and
+                    extraordinary.</p>
+            </div>
+            <div class="reason-card" data-aos>
+                <div class="reason-icon">🎵</div>
+                <h3 class="reason-title">Your Laughter</h3>
+                <p class="reason-text">Your laugh is the sweetest melody I've ever heard — it makes my heart dance.</p>
+            </div>
+            <div class="reason-card" data-aos>
+                <div class="reason-icon">💪</div>
+                <h3 class="reason-title">Your Strength</h3>
+                <p class="reason-text">Your courage and strength inspire me to be a better person every single day.</p>
+            </div>
+            <div class="reason-card" data-aos>
+                <div class="reason-icon">🍓</div>
+                <h3 class="reason-title">You're My Strawberry</h3>
+                <p class="reason-text">Sweet, beautiful, and absolutely irresistible — just like the sweetest
+                    strawberry.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- SWEET TREATS SECTION (Chocolate Strawberries) -->
+    <!-- ════════════════════════════════════════════ -->
+    <section id="sweet-treats" class="section treats-section">
+        <div class="section-header">
+            <span class="section-icon">🍫</span>
+            <h2 class="section-title handwritten">Sweet Like You</h2>
+            <div class="title-decoration">
+                <span>🍓</span><span class="line"></span><span>🍫</span><span class="line"></span><span>🍓</span>
+            </div>
+        </div>
+        <div class="treats-showcase">
+            <div class="treat-item">
+                <div class="treat-visual">🍓</div>
+                <p class="treat-label">Fresh & Sweet</p>
+            </div>
+            <div class="treat-item featured">
+                <div class="treat-visual chocolate-strawberry">
+                    <span class="strawberry-top">🍓</span>
+                    <span class="chocolate-drip">🍫</span>
+                </div>
+                <p class="treat-label">Chocolate Covered Love</p>
+            </div>
+            <div class="treat-item">
+                <div class="treat-visual">🌹</div>
+                <p class="treat-label">Beautiful & Romantic</p>
+            </div>
+        </div>
+        <p class="treats-message handwritten">Every sweet thing reminds me of you, Mira 🍓</p>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- FOREVER TOGETHER SECTION -->
+    <!-- ════════════════════════════════════════════ -->
+    <section id="forever" class="section forever-section">
+        <div class="forever-bg-hearts">
+            <span>❤️</span><span>💕</span><span>💗</span><span>🩷</span><span>❤️</span>
+            <span>💕</span><span>💗</span><span>🩷</span><span>❤️</span><span>💕</span>
+        </div>
+        <div class="forever-content">
+            <div class="quote-ornament top">🍓 ❤️ 🍓</div>
+            <blockquote class="forever-quote">
+                <p class="quote-text handwritten">
+                    "In all the world, there is no heart for me like yours.<br>
+                    In all the world, there is no love for you like mine."
+                </p>
+                <cite class="quote-author">— Maya Angelou</cite>
+            </blockquote>
+            <div class="forever-promise">
+                <div class="promise-ring">💍</div>
+                <p class="promise-text handwritten">Forever & Always, My Beautiful Mira</p>
+                <p class="promise-date">Valentine's Day 2026 🍓</p>
+            </div>
+            <div class="quote-ornament bottom">🌹 💕 🌹</div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- FOOTER -->
+    <!-- ════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="footer-hearts">
+            <span>🍓</span><span>❤️</span><span>🍓</span><span>❤️</span><span>🍓</span>
+        </div>
+        <p class="footer-text handwritten">Made with all my love, for you Mira ❤️</p>
+        <p class="footer-year">Valentine's Day 2026</p>
+    </footer>
+
+    <!-- Background Music (auto-play, loop forever) -->
+    <audio id="bg-music" src="اغنية ميرا.mp3" autoplay loop preload="auto"></audio>
+
+    <!-- Music toggle button -->
+    <button id="music-toggle" class="music-btn playing" title="🎵 Our Song">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <!-- Scroll to top -->
+    <button id="scroll-top" class="scroll-top-btn" title="Back to top">
+        <span>💝</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
